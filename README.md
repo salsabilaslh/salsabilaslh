@@ -15,71 +15,31 @@ I'm **Salsabila Solihah** (Salsa), a Big Data student at Kyungbok University in 
 
 <br/>
 
-## Technical Skills & Technologies
+## Technical Skills
 
-<p align="center">
-  <b>Programming Languages</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=py,java,r,html,css,js&theme=dark" alt="Python, Java, R, HTML5, CSS3, JavaScript" /><br/>
-  <img src="https://img.shields.io/badge/SQL-1a1b27?style=for-the-badge" alt="SQL" />
-</p>
+**Languages & Development**<br/>
+<img height="32" src="https://skillicons.dev/icons?i=py,java,r,html,css,js,git,github,vscode&theme=dark" alt="Python, Java, R, HTML, CSS, JavaScript, Git, GitHub, VS Code" /><br/>
+<sub>Also: SQL</sub>
 
-<p align="center">
-  <b>Data Analysis & Machine Learning</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=sklearn,grafana&theme=dark" alt="scikit-learn, Grafana" /><br/>
-  <img src="https://img.shields.io/badge/Pandas-1a1b27?style=for-the-badge&logo=pandas&logoColor=7aa2f7" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-1a1b27?style=for-the-badge&logo=numpy&logoColor=7aa2f7" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Orange_Data_Mining-1a1b27?style=for-the-badge" alt="Orange Data Mining" />
-  <img src="https://img.shields.io/badge/Tableau-1a1b27?style=for-the-badge&logo=tableau&logoColor=7aa2f7" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Tableau_Prep-1a1b27?style=for-the-badge&logo=tableau&logoColor=7aa2f7" alt="Tableau Prep" />
-</p>
+**Data & Databases**<br/>
+<img height="32" src="https://skillicons.dev/icons?i=sklearn,grafana,mysql,postgres,sqlite&theme=dark" alt="scikit-learn, Grafana, MySQL, PostgreSQL, SQLite" /><br/>
+<sub>Also: Pandas · NumPy · Orange Data Mining · Tableau · Tableau Prep</sub>
 
-<p align="center">
-  <b>Database Management</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark" alt="MySQL, PostgreSQL, SQLite" /><br/>
-  <img src="https://img.shields.io/badge/DBeaver-1a1b27?style=for-the-badge&logo=dbeaver&logoColor=7aa2f7" alt="DBeaver" />
-  <img src="https://img.shields.io/badge/MySQL_Workbench-1a1b27?style=for-the-badge&logo=mysql&logoColor=7aa2f7" alt="MySQL Workbench" />
-</p>
-
-<p align="center">
-  <b>Development Tools & Environments</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=vscode,anaconda,git,github&theme=dark" alt="Visual Studio Code, Anaconda, Git, GitHub" /><br/>
-  <img src="https://img.shields.io/badge/Jupyter_Notebook-1a1b27?style=for-the-badge&logo=jupyter&logoColor=7aa2f7" alt="Jupyter Notebook" />
-  <img src="https://img.shields.io/badge/Google_Colab-1a1b27?style=for-the-badge&logo=googlecolab&logoColor=7aa2f7" alt="Google Colab" />
-  <img src="https://img.shields.io/badge/RStudio-1a1b27?style=for-the-badge&logo=rstudioide&logoColor=7aa2f7" alt="RStudio" />
-</p>
-
-<p align="center">
-  <b>Used in Projects</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" /><br/>
-  <img src="https://img.shields.io/badge/Streamlit-1a1b27?style=for-the-badge&logo=streamlit&logoColor=7aa2f7" alt="Streamlit" />
-</p>
-
-<p align="center">
-  <b>Other Technologies</b><br/><br/>
-  <img src="https://img.shields.io/badge/AppSheet-1a1b27?style=for-the-badge&logo=appsheet&logoColor=7aa2f7" alt="AppSheet" />
-  <img src="https://img.shields.io/badge/VMware_Workstation-1a1b27?style=for-the-badge&logo=vmware&logoColor=7aa2f7" alt="VMware Workstation" />
-  <img src="https://img.shields.io/badge/FileZilla-1a1b27?style=for-the-badge&logo=filezilla&logoColor=7aa2f7" alt="FileZilla" />
-</p>
+**Tools & Platforms**<br/>
+<img height="32" src="https://skillicons.dev/icons?i=anaconda,fastapi&theme=dark" alt="Anaconda, FastAPI" /><br/>
+<sub>Also: Jupyter Notebook · Google Colab · RStudio · DBeaver · MySQL Workbench · AppSheet · VMware Workstation · FileZilla · Streamlit</sub>
 
 <br/>
 
 ## GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=salsabilaslh&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Salsa's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salsabilaslh&layout=donut&langs_count=6&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=salsabilaslh&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
-</p>
-
-<br/>
-
-## Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=salsabilaslh&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
 </p>
 
 <br/>
